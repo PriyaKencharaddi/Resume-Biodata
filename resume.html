@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Priya K - Resume</title>
+
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Body & Background */
+    body {
+      background: linear-gradient(135deg, #d0e7ff, #f0f7ff);
+      padding: 30px;
+      color: #37474f;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* Top Navigation */
+    .top-nav {
+      text-align: center;
+      background-color: #4a90e2;
+      padding: 10px 0;
+      margin-bottom: 30px;
+      border-radius: 5px;
+      box-shadow: 0 4px 8px rgba(74, 144, 226, 0.5);
+    }
+
+    .top-nav a {
+      color: white;
+      font-weight: bold;
+      margin: 0 20px;
+      text-decoration: none;
+      font-size: 1.1em;
+      transition: color 0.3s;
+    }
+
+    .top-nav a.active {
+      text-decoration: underline;
+      color: #ffd54f;
+    }
+
+    .top-nav a:hover {
+      color: #ffd54f;
+    }
+
+    /* Resume Card */
+    .resume {
+      background: #fff;
+      max-width: 900px;
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      padding: 40px 50px;
+    }
+
+    /* Header Section */
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      color: #1e88e5;
+      margin-bottom: 5px;
+    }
+
+    header .title {
+      font-size: 1.2rem;
+      color: #607d8b;
+      margin-bottom: 10px;
+    }
+
+    .contact p {
+      font-size: 0.9rem;
+      color: #455a64;
+      margin-bottom: 30px;
+    }
+
+    /* Section Titles */
+    section h2 {
+      font-size: 1.5rem;
+      color: #1e88e5;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #90caf9;
+      padding-bottom: 5px;
+    }
+
+    /* Paragraph text */
+    section p {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    /* Lists */
+    ul {
+      list-style-type: disc;
+      padding-left: 20px;
+      margin-bottom: 25px;
+      color: #37474f;
+    }
+
+    li {
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+
+    /* Education Entries */
+    .edu-entry p {
+      margin-bottom: 20px;
+      font-size: 1rem;
+      color: #455a64;
+    }
+
+    .edu-entry strong {
+      color: #1e88e5;
+    }
+
+    .edu-entry em {
+      color: #607d8b;
+    }
+
+    /* Navigation Buttons (optional feature section) */
+    .nav-buttons {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-buttons a {
+      background-color: #90caf9;
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      font-size: 1rem;
+      border-radius: 8px;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      font-weight: bold;
+    }
+
+    .nav-buttons a:hover {
+      background-color: #42a5f5;
+      transform: scale(1.05);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      section h2 {
+        font-size: 1.3rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="top-nav">
+    <a href="index.html">Home</a>
+    <a href="resume.html" class="active">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+  </nav>
+
+  <!-- Resume Content -->
+  <div class="resume">
+    <header>
+      <h1>Priya Parashuram Kencharaddi</h1>
+      <p class="title">Computer Science Engineering Student</p>
+      <div class="contact">
+        <p>📞 +91 6361324375 | ✉️ priya05@gmail.com | 📍 Laxmeshwar-582116</p>
+      </div>
+    </header>
+
+    <section class="objective">
+      <h2>Objective</h2>
+      <p>
+        To gain practical experience in computer science engineering by applying my academic knowledge and learning new technologies. Eager to develop skills in software development and contribute to real-world projects.
+      </p>
+    </section>
+
+    <section class="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>C Programming (Basics)</li>
+        <li>Python (Basics)</li>
+        <li>HTML</li>
+        <li>Decision making</li>
+      </ul>
+    </section>
+
+    <section class="languages">
+      <h2>Languages</h2>
+      <ul>
+        <li>English</li>
+        <li>Kannada</li>
+        <li>Hindi</li>
+      </ul>
+    </section>
+
+    <section class="education">
+      <h2>Education</h2>
+      <div class="edu-entry">
+        <p><strong>Bachelor of Engineering (2023 - 2027)</strong><br>
+        Smt Kamala and Sri Venkappa M. Agadi College of Engineering and Technology, Laxmeshwar<br>
+        <em>CGPA: 8.4</em></p>
+      </div>
+
+      <div class="edu-entry">
+        <p><strong>Pre-University College (2021 - 2023)</strong><br>
+        SJ PU College, Bangalore<br>
+        <em>Percentage: 90%</em></p>
+      </div>
+
+      <div class="edu-entry">
+        <p><strong>Secondary School (2020 - 2021)</strong><br>
+        Unique School, Laxmeshwar<br>
+        <em>Percentage: 95%</em></p>
+      </div>
+    </section>
+
+    <section class="certifications">
+      <h2>Certifications & Achievements</h2>
+      <ul>
+        <li>Online C-Programming Test – IIT Bombay</li>
+        <li>Online Java Programming Test – IIT Bombay</li>
+        <li>Online Python Programming Test - IIT Bombay</li>
+        <li>Participant in Byteverse 7.0 Hackathon</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>

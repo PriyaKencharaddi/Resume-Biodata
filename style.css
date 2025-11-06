@@ -1,0 +1,61 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* Body */
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to right, #e3f2fd, #eceff1);
+  }
+  
+  /* Card */
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 40px;
+    width: 450px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Profile */
+  .profile h1 {
+    font-size: 22px;
+    color: #37474f;
+  }
+  
+  .tagline {
+    font-size: 14px;
+    color: #607d8b;
+    margin-top: 5px;
+  }
+  
+  /* Buttons */
+  .nav-buttons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  .nav-buttons button {
+    background: #0056b3; /* Darker blue */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .nav-buttons button:hover {
+    background: #003c8f; /* Even darker on hover */
+  }
+  
